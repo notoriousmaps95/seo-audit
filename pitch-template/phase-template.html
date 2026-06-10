@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[CLIENT NAME] — Phase [N]: [Phase Title]</title>
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+<!-- ===== Navigation (copy this block identically to every phase page) ===== -->
+<nav class="phase-nav" aria-label="Phase navigation">
+  <div class="phase-nav-inner">
+    <a class="phase-nav-brand" href="index.html">[CLIENT NAME] Audit</a>
+    <div class="phase-nav-links">
+      <a class="phase-nav-link" href="index.html"><span class="num">00</span>Overview</a>
+      <a class="phase-nav-link" href="01-initial-impression.html"><span class="num">01</span>Initial Impression</a>
+      <a class="phase-nav-link" href="02-product-analysis.html"><span class="num">02</span>Product Analysis</a>
+      <a class="phase-nav-link" href="03-collection-page-analysis.html"><span class="num">03</span>Collection Pages</a>
+      <a class="phase-nav-link" href="04-brand-entity-analysis.html"><span class="num">04</span>Brand Entity</a>
+      <a class="phase-nav-link" href="05-backlink-analysis.html"><span class="num">05</span>Backlinks</a>
+      <a class="phase-nav-link" href="06-roadmap.html"><span class="num">06</span>Roadmap</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== Hero ===== -->
+<header class="hero">
+  <div class="container">
+    <div class="hero-meta">
+      <span>[Your Agency Name]</span>
+      <span class="dot"></span>
+      <span>[AUDIT DATE]</span>
+      <span class="dot"></span>
+      <span>Phase [N] of 6</span>
+    </div>
+    <h1>Phase [N]: [Phase Title]</h1>
+    <p class="hero-lede">
+      [One or two sentences describing what this phase covers and the headline finding.]
+    </p>
+  </div>
+</header>
+
+<!-- ===== Score + key stats ===== -->
+<section class="section">
+  <div class="container">
+
+    <!-- Score ring for this phase -->
+    <!-- data-offset = 628.32 × (1 - score/100). e.g. 60/100 → 628.32 × 0.40 = 251.33 -->
+    <div class="score-grid">
+      <div class="score-ring-wrap">
+        <div class="score-ring">
+          <svg viewBox="0 0 240 240" aria-hidden="true">
+            <circle class="track" cx="120" cy="120" r="100" />
+            <circle class="progress" cx="120" cy="120" r="100"
+                    stroke-dasharray="628.32"
+                    stroke-dashoffset="628.32"
+                    data-offset="251.33" />
+          </svg>
+          <div class="label">
+            <div class="num">60</div>
+            <div class="total">/ 100</div>
+            <div class="verdict">[Verdict]</div>
+          </div>
+        </div>
+      </div>
+      <div class="score-bars">
+        <div class="score-bar"><div class="score-bar-label">Signal 1</div><div class="score-bar-track"><div class="score-bar-fill" data-width="70%"></div></div><div class="score-bar-num">70</div></div>
+        <div class="score-bar"><div class="score-bar-label">Signal 2</div><div class="score-bar-track"><div class="score-bar-fill sev-amber" data-width="50%"></div></div><div class="score-bar-num">50</div></div>
+        <div class="score-bar"><div class="score-bar-label">Signal 3</div><div class="score-bar-track"><div class="score-bar-fill sev-red" data-width="30%"></div></div><div class="score-bar-num">30</div></div>
+      </div>
+    </div>
+
+    <!-- Stat cards — use accent / danger / warn / good -->
+    <div class="stat-grid">
+      <div class="stat-card accent">
+        <div class="stat-num">[XX]</div>
+        <div class="stat-label">[Opportunity metric and label]</div>
+      </div>
+      <div class="stat-card danger">
+        <div class="stat-num">[XX]</div>
+        <div class="stat-label">[Critical issue metric and label]</div>
+      </div>
+      <div class="stat-card warn">
+        <div class="stat-num">[XX]</div>
+        <div class="stat-label">[Warning metric and label]</div>
+      </div>
+      <div class="stat-card good">
+        <div class="stat-num">[XX]</div>
+        <div class="stat-label">[Positive metric and label]</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== Main findings ===== -->
+<section class="section">
+  <div class="container">
+    <div class="section-label">Key findings</div>
+
+    <!-- Callouts: use .callout / .callout.danger / .callout.warn / .callout.good / .callout.warm -->
+    <div class="callout danger">
+      <div class="callout-label">Critical</div>
+      <p style="margin: 0;">[Critical finding with evidence — URL, GSC number, or metric.]</p>
+    </div>
+
+    <div class="callout warn">
+      <div class="callout-label">Warning</div>
+      <p style="margin: 0;">[Warning finding with evidence.]</p>
+    </div>
+
+    <div class="callout good">
+      <div class="callout-label">Working</div>
+      <p style="margin: 0;">[What's working well — evidence.]</p>
+    </div>
+
+    <!-- Data table -->
+    <h3>Evidence table</h3>
+    <div class="data-table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>URL / Item</th>
+            <th>Finding</th>
+            <th>Severity</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="url">/example-url</td>
+            <td>[Finding description]</td>
+            <td><span class="pill red">Critical</span></td>
+            <td>[Recommended fix]</td>
+          </tr>
+          <tr>
+            <td class="url">/example-url-2</td>
+            <td>[Finding description]</td>
+            <td><span class="pill amber">Warning</span></td>
+            <td>[Recommended fix]</td>
+          </tr>
+          <tr>
+            <td class="url">/example-url-3</td>
+            <td>[Finding description]</td>
+            <td><span class="pill green">Pass</span></td>
+            <td>No action needed</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Expandable evidence accordion -->
+    <h3>Supporting evidence</h3>
+
+    <details class="evidence">
+      <summary>[Evidence item title — e.g. "Homepage title tag analysis"]</summary>
+      <div class="evidence-body">
+        <p>[Detailed evidence, screenshots, or raw data here.]</p>
+      </div>
+    </details>
+
+    <details class="evidence">
+      <summary>[Evidence item title 2]</summary>
+      <div class="evidence-body">
+        <p>[Detailed evidence here.]</p>
+      </div>
+    </details>
+
+    <!-- Compare good vs bad -->
+    <h3>Before / After — [element being compared]</h3>
+    <div class="compare-grid">
+      <div class="compare-col bad">
+        <h4>Current (broken)</h4>
+        <ul>
+          <li>[Issue 1]</li>
+          <li>[Issue 2]</li>
+          <li>[Issue 3]</li>
+        </ul>
+      </div>
+      <div class="compare-col good">
+        <h4>Recommended</h4>
+        <ul>
+          <li>[Fix 1]</li>
+          <li>[Fix 2]</li>
+          <li>[Fix 3]</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Code / schema snippet with copy button -->
+    <h3>Recommended schema / code fix</h3>
+    <div class="copy-block">
+      <pre><code>{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "[CLIENT NAME]",
+  "url": "https://[domain]",
+  "logo": "https://[domain]/logo.png",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "[City]",
+    "addressCountry": "[Country Code]"
+  }
+}</code></pre>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== Priority actions for this phase ===== -->
+<section class="section" style="background: #F2F1EB;">
+  <div class="container">
+    <div class="section-label">Phase [N] priorities</div>
+    <h2 style="margin-top: 0;">Top fixes (impact × effort)</h2>
+
+    <div class="data-table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Fix</th>
+            <th>Impact</th>
+            <th>Effort</th>
+            <th>Owner</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td><strong>[Highest-impact fix]</strong><br><small>[Brief description with evidence]</small></td>
+            <td><span class="pill red">High</span></td>
+            <td>Low</td>
+            <td>[Team/Person]</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td><strong>[Second fix]</strong><br><small>[Brief description with evidence]</small></td>
+            <td><span class="pill amber">Medium</span></td>
+            <td>Medium</td>
+            <td>[Team/Person]</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td><strong>[Third fix]</strong><br><small>[Brief description with evidence]</small></td>
+            <td><span class="pill amber">Medium</span></td>
+            <td>High</td>
+            <td>[Team/Person]</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer (copy identically to every phase) ===== -->
+<footer class="footer">
+  <div class="container">
+    <div><strong>[Your Agency Name]</strong> · [AUDIT DATE]</div>
+    <div class="footer-nav">
+      <a href="01-initial-impression.html">Phase 1</a>
+      <a href="02-product-analysis.html">Phase 2</a>
+      <a href="03-collection-page-analysis.html">Phase 3</a>
+      <a href="04-brand-entity-analysis.html">Phase 4</a>
+      <a href="05-backlink-analysis.html">Phase 5</a>
+      <a href="06-roadmap.html">Phase 6</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/nav.js" defer></script>
+</body>
+</html>
